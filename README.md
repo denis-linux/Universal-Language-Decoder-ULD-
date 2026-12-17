@@ -17,3 +17,5 @@ python baseline.py --seed 42
 python baseline.py --seed 43 --null
 ```
 Стартовый код не является MUSE или универсальным переводчиком. Исполнение и результаты пока не проверены.
+
+- [HSI/1 — semantic translation extension](https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md) · [ULD integration](implementation.md#hsi1--known-meanings-and-cross-language-handles). Proposed, not evaluated.
