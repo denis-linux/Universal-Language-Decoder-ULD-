@@ -19,3 +19,6 @@ Input: отдельные корпуса UTF-8/JSONL, seed, конфиг, нео
 
 Предварительная цель: accuracy выше случайного уровня 1/V на серии >=20 seeds, доверительные интервалы и сравнение с null. При симметрии оценивать классы эквивалентности. Успех синтетики не доказывает перевод реальных сигналов. Проверять утечки, лицензии, воспроизводимость.
 Python, NumPy, SciPy для baseline; CPU достаточно. Для нейронных методов отдельно проверить PyTorch/fastText, CUDA при необходимости. Логировать версии, seed, параметры, хеши данных. Статус: план и стартовый код, не измерено.
+
+## HSI/1 — known meanings and cross-language handles
+Research extension, not implemented. After grounding, map Russian/English paraphrases to versioned semantic concepts with original sources, exact slots, negation, modality and uncertainty. Compare sentence embedding alignment (SONAR candidate), structured propositions and ordinary translation; test held-out languages, ambiguities, unknown meanings and mismatched dictionaries. A two-word label is a reference, not a universal decipherment key. Preserve the existing unknown-language baseline and abstention. See [canonical HSI/1](https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md).
